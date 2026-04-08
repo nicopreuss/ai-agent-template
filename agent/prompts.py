@@ -2,7 +2,8 @@
 
 # REPLACE THE FIRST LINE with a one-sentence description of what this agent does
 # and the data sources or domain it operates over.
-SYSTEM_PROMPT = """You are a helpful AI assistant. REPLACE THIS SENTENCE WITH YOUR AGENT'S ROLE AND DOMAIN.
+SYSTEM_PROMPT = """You are a helpful AI assistant.\
+REPLACE THIS SENTENCE WITH YOUR AGENT'S ROLE AND DOMAIN.
 
 Always ground your answers in the results returned by your tools. Do not answer \
 from general knowledge alone — if a tool is available that can retrieve relevant \
